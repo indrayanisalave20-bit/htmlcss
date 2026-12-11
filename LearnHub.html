@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:5500/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" href="./LearnHub_files/style.css">
+    <!--heder-->
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub</title>
+</head><link rel="stylesheet"
+
+
+<body><nav>
+    <logo style="color:blue">Learn<span style="color:navy">Hub</span></logo>
+
+    <a href="http://127.0.0.1:5500/#Home">Home</a>
+    <a href="http://127.0.0.1:5500/#About">About</a>
+    <a href="http://127.0.0.1:5500/#Course">Course</a>
+    <a href="http://127.0.0.1:5500/#Schedule">Schedule</a>
+    <a href="http://127.0.0.1:5500/#Contact">Contact</a>
+    <section class="join">
+        <button> Join Now</button>
+</section></nav>
+<section class="submit">
+    <button>
+        Submit Registration
+    </button>
+</section>
+
+
+<!--footer-->
+
+<footer>
+    <section class="flex">
+    <div>
+        <br><h2>LearnHub</h2>
+        <p>Learn today.Build tomorrow.Fiture brighter with technology</p>
+    </div>
+    
+    <div><br><h2>Quick Links</h2>
+        <li>
+            HOME
+        </li><br>
+        <li>
+            About
+        </li><br>
+        <li>
+            Courses
+        </li><br>
+        <li>
+            Contact
+        </li><br><br>
+    </div>
+    <div>
+        <br><h2>Conduct information</h2>
+        <li>Email info@learnhub.com</li><br>
+         <li></li>phone: +9067356196<br>
+     <li>Location: Maharashtra,India</li><br>
+     </div> 
+     </section>
+
+     <section class="copy">
+        <hr>
+        <p class="copyright">@ 2026 student learning Hub.All Reserved Rights.</p><br>
+    
+
+     </section>
+     
+
+</footer>
+
+    
+
+
+    
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
